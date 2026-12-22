@@ -1,0 +1,8 @@
+raw rows: 661
+duplicate rows: 31
+rejected rows: 11
+clean rows (incl. valid refunds): 619
+net revenue: 161655
+top item by net quantity: sandwich
+suspicious cashier: C2
+under-charged amount per cashier: {'C1': 0, 'C2': 1920, 'C3': 40, 'C4': 80}
